@@ -1,0 +1,449 @@
+/* phần đăng hâp đăng ký */
+/* reset & font */
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* Page background: ảnh được chèn bằng <img> trong HTML, CSS chỉ đặt vị trí */
+.page-background {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+}
+
+.page-background img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  filter: blur(0px) brightness(0.9);
+}
+
+/* Container căn giữa */
+.auth-container {
+  width: 800px;
+  max-width: 92%;
+  margin: 6vh auto;
+  background: linear-gradient(90deg, #81b0da, #65d8b2);
+  border-radius: 14px;
+  padding: 26px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+  text-align: center;
+  position: relative;
+}
+
+/* Ảnh nhỏ bên trong khung: đường dẫn ảnh là ở HTML */
+.auth-image img {
+  width: 110px;
+  height: 110px;
+  object-fit: cover;
+  border-radius: 50%;
+  display: block;
+  margin: 0 auto 14px auto;
+  border: 4px solid rgba(255, 255, 255, 0.6);
+}
+
+/* Tiêu đề form */
+.auth-container h2 {
+  margin: 4px 0 14px 0;
+  font-size: 35px;
+  color: #222;
+  display: inline-flex;
+  gap: 8px;
+  align-items: center;
+}
+
+/* Input group với icon */
+.input-group {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 10px 0;
+  padding: 8px 10px;
+  border-radius: 8px;
+  background: #fafafa;
+  border: 1px solid #e0e0e0;
+}
+
+.input-group i {
+  color: #666;
+  font-size: 30px;
+  width: 28px;
+  text-align: center;
+}
+
+.input-group input {
+  border: none;
+  outline: none;
+  flex: 1;
+  font-size: 40px;
+  background: transparent;
+  padding: 6px 0;
+}
+
+/* Button */
+button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 12px;
+  border: none;
+  border-radius: 8px;
+  font-size: 40px;
+  cursor: pointer;
+  color: #0f0f0f;
+  background: linear-gradient(90deg, #185183, #8bdfe4);
+  display: inline-flex;
+  justify-content: center;
+  gap: 8px;
+  align-items: center;
+}
+
+button:hover {
+  filter: brightness(0.95);
+}
+
+/* Switch line */
+.switch-line {
+  margin-top: 12px;
+  font-size: 30px;
+  color: #444;
+  color: #007bff;
+  text-decoration: none;
+}
+
+.switch-line a:hover {
+  text-decoration: underline;
+}
+
+/* small screen tweak */
+@media (max-width:480px) {
+  .auth-container {
+    margin: 4vh 12px;
+    padding: 18px;
+    width: 90px;
+    height: 90px;
+  }
+
+  button {
+    font-size: 15px;
+    padding: 10px;
+  }
+}
+
+/* phần trang chủ */
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(90deg, #26d6be, #17ade9);
+  line-height: 1.6;
+}
+
+/* Container */
+.container {
+  max-width: 1100px;
+  margin: auto;
+  background:linear-gradient(90deg, #8d9ead, #70c9ab);
+  padding: 20px;
+}
+
+/* Banner Top */
+.banner-top {
+  display: flex ;
+  justify-content: space-evenly;
+  align-items: center;
+  padding: 8px 0;
+}
+
+.slogan {
+  font-weight: bold;
+  color: #030405;
+  font-size: 30px;
+  font-style: unset;
+}
+
+/* Nút đăng nhập đăng ký nhỏ gọn */
+.auth .btn {
+  margin-left: 2px;
+  padding: 5px 3px;
+  border: none;
+  background: #3638bd;  
+  color: #dddcdc;
+  border-radius: 8px;
+  font-size: 15px; /* nhỏ hơn logo */ 
+  cursor: pointer;
+  font-weight: bolder;
+}
+
+.auth .btn:hover {
+  background: #ffffff;
+  color: #000000; 
+}
+
+/* Banner Mid */
+.banner-mid {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0;
+  border-top: 5px solid #ffffff;
+}
+
+/* Logo */
+.logo-area {
+  display: flex;
+  align-items: center;
+}
+
+.logo-img {
+  width: 140px;   /* to hơn */
+  height: 100px;
+  margin-right: 20px;
+  object-fit: contain;
+}
+
+.logo-text {
+  font-size: 35px; /* chữ lớn hơn nút login */
+  font-weight: bold;
+  color: #000000;
+}
+
+/* Menu */
+.menu a {
+  margin-left: 25px;
+  text-decoration: none;
+  color: #000000;
+  font-weight: bold;
+  font-size: 20px;
+  transition: color 0.3s;
+  background-color: rgb(129, 238, 238);
+  padding: 8px 12px;
+  border-radius: 8px;
+}
+
+.menu a:hover {
+  color: #0a0a0a;
+  background-color: #ffffff;
+
+}
+
+/* Banner Bottom */
+.banner-bottom {
+  text-align: center;
+  padding: 25px;
+  box-shadow: #094785 0px 20px 20px ;
+  border-radius: 20px;
+  margin: 10px 0;
+}
+
+.banner-bottom h1 {
+  font-size: 2.2rem;
+  margin-bottom: 10px;
+  color: #094785;
+ font-weight: bold;
+}
+
+.banner-bottom p {
+  font-size: 1.5rem;
+  color: #000000;
+  font-weight: 500;
+}
+
+/* Intro */
+.intro {
+  text-align: center;
+  padding: 20px 0;
+  font-size: 20px;
+  border-radius: 20px;
+  margin: 20px 0;
+  border: #007bff;
+  box-shadow: #2cc3c9 10px 20px 20px 10px ;
+}
+
+/* Features */
+.features {
+  border-top: #e9e9e9 5px solid;
+  padding: 30px 0;
+  display: flex;
+  margin: auto;
+  gap: 30px;
+  flex-direction: column;
+  max-width: 100%;
+}
+
+.feature {
+  display: flex;  
+  align-items: center;
+  margin-bottom: 30px;
+  gap: 20px;
+  border: 3px solid #ffffff;
+  padding: 10px;
+  border-radius: 10px;
+  opacity: 0.1; /* ẩn trước khi scroll tới */
+  transition: opacity 0.9s;
+
+}
+/* ảnh mặc định bên trái */
+.feature img {  
+  width: 220px ;
+  max-width: fit-content;
+  height: 130px;
+  object-fit: cover;
+  margin-right: 20px;
+  border-radius: 10px;
+  border: 2px solid #2dca5d;
+  box-shadow: 0 20px 8px rgba(0, 0, 0, 0.1);
+}
+/* Dòng chẵn đảo vị trí (ảnh bên phải) */
+.feature:nth-child(even) {
+  flex-direction: row-reverse;
+}
+
+/* Khi được thêm class visible thì chạy animation */
+.feature.visible:nth-child(odd) {
+  animation: fadeLeft 1s forwards;
+}
+
+.feature.visible:nth-child(even) {
+  animation: fadeRight 1s forwards;
+}
+
+.feature .text h3 {
+  flex: 1;
+  font-size: 30px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: #004aad;
+}
+.feature .text p {
+  flex: 1;
+  color: #000000;
+  font-size: 1.1rem;
+  min-width:  250px;
+}
+/* Hiệu ứng fade-in */
+@keyframes fadeLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes fadeRight {
+  from {
+    opacity: 0;
+    transform: translateX(50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Reviews */
+.reviews {
+  border-top: #e9e9e9 2px solid;
+  text-align: center;
+  margin: 40px 0;
+}
+
+.review-list {
+  display: flex;
+  gap: 20px;
+  overflow: hidden;
+}
+
+.review {
+  min-width: 300px;
+  position: relative;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.review img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.overlay {
+  position: absolute;
+  top: 10px; /* sát gần khung trên */
+  left: 50%;
+  transform: translateX(-50%);
+  text-align: center;
+  width: 90%;
+  color: #fff;
+  background: rgba(0,0,0,0.4);
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.stars {
+  font-size: 1.5rem;
+  color: gold;
+  margin-bottom: 5px;
+}
+
+
+
+/* Footer */
+.footer {
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
+  margin: auto;
+  padding: 30px 20px;
+  border-top: 2px solid #ddd;
+  gap: 50px;
+  background: linear-gradient(90deg, #8d9ead, #70c9ab);
+}
+.footer-col {
+  flex: 1;
+  position: relative;
+  padding: 0 20px;
+  min-width: 200px;
+  max-width: 300px;
+  border-right: #ffffff 3px solid;
+}
+
+.footer-col:not(:last-child)::after {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 1px;
+  height: 100%;
+  content: "";  
+}
+
+
+.footer-col h3 {
+  margin-bottom: 10px;
+  color: #004aad;
+  background-origin: padding-box;
+  font-weight: bold;
+}
+
+.footer-col p {
+  margin-bottom: 5px;
+  color: #000000;
+  font-size: 20px;
+  font-weight: bold;
+}
